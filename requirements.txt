@@ -1,0 +1,28 @@
+# ShapeBuilder Dependencies
+#
+# IMPORTANT: Do NOT use pip to install these dependencies!
+# This file is for reference only.
+#
+# pythonocc-core has compatibility issues with:
+# - Python 3.14+
+# - pip installations
+#
+# Required Setup:
+# 1. Install Miniconda: https://docs.conda.io/en/latest/miniconda.html
+# 2. Create environment: conda create -n shapebuilder python=3.13.5
+# 3. Activate environment: conda activate shapebuilder
+# 4. Install pythonocc: conda install -c conda-forge pythonocc-core
+#
+# OR use the environment.yml file:
+#   conda env create -f environment.yml
+#   conda activate shapebuilder
+
+# Core CAD library (install via conda only!)
+pythonocc-core>=7.7.0
+
+# Standard library dependencies (already included in Python):
+# - json
+# - typing
+# - logging
+# - argparse
+# - sys

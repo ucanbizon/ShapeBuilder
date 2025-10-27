@@ -1,0 +1,1 @@
+# Core module for CAD operations parsing and geometry building

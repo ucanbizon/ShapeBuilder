@@ -1,0 +1,1143 @@
+{
+  "Sketches": [
+    {
+      "Name": "23",
+      "Plane": "Front",
+      "PlaneType": 0,
+      "Segments": [
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": -0.01699999999999998,
+            "Y": -0.030000000000000006,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.02,
+            "Y": -0.026999999999999986,
+            "Z": 0.0
+          },
+          "Center": {
+            "X": -0.017,
+            "Y": -0.027000000000000007,
+            "Z": 0.0
+          },
+          "Radius": 0.002999999999999999,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": -1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.02,
+            "Y": -0.026999999999999982,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.01699999999999998,
+            "Y": -0.030000000000000002,
+            "Z": 0.0
+          },
+          "Center": {
+            "X": 0.017,
+            "Y": -0.027000000000000003,
+            "Z": 0.0
+          },
+          "Radius": 0.002999999999999999,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": -1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.019999999999999993,
+            "Y": 0.02699999999999998,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.016999999999999973,
+            "Y": 0.03,
+            "Z": 0.0
+          },
+          "Center": {
+            "X": 0.016999999999999994,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "Radius": 0.002999999999999999,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": -0.020000000000000007,
+            "Y": 0.026999999999999972,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.016999999999999987,
+            "Y": 0.029999999999999992,
+            "Z": 0.0
+          },
+          "Center": {
+            "X": -0.017000000000000008,
+            "Y": 0.026999999999999993,
+            "Z": 0.0
+          },
+          "Radius": 0.002999999999999999,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": -1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": -0.016999999999999987,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.016999999999999987,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "Center": {
+            "X": -0.016999999999999987,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "Radius": 0.0,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": -1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": -0.017000000000000008,
+            "Y": -0.026999999999999986,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.017000000000000008,
+            "Y": -0.026999999999999986,
+            "Z": 0.0
+          },
+          "Center": {
+            "X": -0.017000000000000008,
+            "Y": -0.026999999999999986,
+            "Z": 0.0
+          },
+          "Radius": 0.0,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": -1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.01699999999999998,
+            "Y": -0.027000000000000003,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.01699999999999998,
+            "Y": -0.027000000000000003,
+            "Z": 0.0
+          },
+          "Center": {
+            "X": 0.01699999999999998,
+            "Y": -0.027000000000000003,
+            "Z": 0.0
+          },
+          "Radius": 0.0,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": -1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.016999999999999994,
+            "Y": 0.02699999999999998,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.016999999999999973,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "Center": {
+            "X": 0.016999999999999973,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "Radius": 2.943923360032078E-17,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.016999999999999973,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.016999999999999987,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.016999999999999973,
+            "Y": 0.03,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.016999999999999987,
+            "Y": 0.029999999999999992,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.019999999999999993,
+            "Y": 0.02699999999999998,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.02,
+            "Y": -0.026999999999999982,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.01699999999999998,
+            "Y": -0.030000000000000002,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.01699999999999998,
+            "Y": -0.030000000000000006,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": -0.020000000000000007,
+            "Y": 0.026999999999999972,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.02,
+            "Y": -0.026999999999999986,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.019999999999999993,
+            "Y": 0.03,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.02,
+            "Y": -0.030000000000000006,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": true,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.02,
+            "Y": -0.030000000000000002,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.020000000000000007,
+            "Y": 0.029999999999999992,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": true,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": -0.016999999999999987,
+            "Y": 0.027,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.017000000000000008,
+            "Y": -0.026999999999999986,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.01699999999999998,
+            "Y": -0.027000000000000003,
+            "Z": 0.0
+          },
+          "End": {
+            "X": -0.017000000000000008,
+            "Y": -0.026999999999999986,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.016999999999999994,
+            "Y": 0.02699999999999998,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.01699999999999998,
+            "Y": -0.027000000000000003,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        }
+      ],
+      "PlaneOrigin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "PlaneNormal": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 1.0
+      },
+      "RegionCount": 0,
+      "ContourCount": 0
+    },
+    {
+      "Name": "40",
+      "Plane": "Face",
+      "PlaneType": 1,
+      "Segments": [
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.019999999999999997,
+            "Y": 0.004385575570841034,
+            "Z": 1.6606554286605546
+          },
+          "End": {
+            "X": 0.019999999999999997,
+            "Y": 0.004385575570841034,
+            "Z": 1.6606554286605546
+          },
+          "Center": {
+            "X": 0.019999999999999997,
+            "Y": 2.5699607051508263E-18,
+            "Z": 1.675
+          },
+          "Radius": 0.014999999999999911,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.019999999999999997,
+            "Y": 0.004385575570841036,
+            "Z": 0.06065542866055447
+          },
+          "End": {
+            "X": 0.019999999999999997,
+            "Y": 0.004385575570841036,
+            "Z": 0.06065542866055447
+          },
+          "Center": {
+            "X": 0.019999999999999997,
+            "Y": 2.5699607051508263E-18,
+            "Z": 0.07499999999999991
+          },
+          "Radius": 0.014999999999999911,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        }
+      ],
+      "PlaneOrigin": {
+        "X": 0.019999999999999997,
+        "Y": -1.734723475976807E-18,
+        "Z": 0.875
+      },
+      "PlaneNormal": {
+        "X": 1.0,
+        "Y": 1.2849803525754134E-16,
+        "Z": -0.0
+      },
+      "RegionCount": 0,
+      "ContourCount": 0
+    },
+    {
+      "Name": "55",
+      "Plane": "Face",
+      "PlaneType": 1,
+      "Segments": [
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.020000000000000007,
+            "Y": -0.07561442442915893,
+            "Z": 0.9106554286605546
+          },
+          "End": {
+            "X": 0.020000000000000007,
+            "Y": -0.07561442442915893,
+            "Z": 0.9106554286605546
+          },
+          "Center": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999996,
+            "Z": 0.925
+          },
+          "Radius": 0.01499999999999991,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.020000000000000007,
+            "Y": -0.07561442442915889,
+            "Z": 0.8106554286605544
+          },
+          "End": {
+            "X": 0.020000000000000007,
+            "Y": -0.07561442442915889,
+            "Z": 0.8106554286605544
+          },
+          "Center": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999995,
+            "Z": 0.825
+          },
+          "Radius": 0.015000000000000024,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999996,
+            "Z": 0.9549999999999998
+          },
+          "End": {
+            "X": 0.02000000000000001,
+            "Y": -0.10999999999999993,
+            "Z": 0.9249999999999999
+          },
+          "Center": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999996,
+            "Z": 0.925
+          },
+          "Radius": 0.029999999999999805,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.02000000000000001,
+            "Y": -0.10999999999999992,
+            "Z": 0.8250000000000001
+          },
+          "End": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999995,
+            "Z": 0.7950000000000002
+          },
+          "Center": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999995,
+            "Z": 0.825
+          },
+          "Radius": 0.02999999999999997,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999996,
+            "Z": 0.925
+          },
+          "End": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999995,
+            "Z": 0.825
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": true,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.02,
+            "Y": -0.030000000000000002,
+            "Z": 0.875
+          },
+          "End": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999996,
+            "Z": 0.875
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": true,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999996,
+            "Z": 0.9549999999999998
+          },
+          "End": {
+            "X": 0.019999999999999993,
+            "Y": 0.026999999999999958,
+            "Z": 0.955
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.020000000000000007,
+            "Y": -0.07999999999999995,
+            "Z": 0.7950000000000002
+          },
+          "End": {
+            "X": 0.019999999999999993,
+            "Y": 0.02699999999999998,
+            "Z": 0.795
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.019999999999999993,
+            "Y": 0.02699999999999998,
+            "Z": 0.795
+          },
+          "End": {
+            "X": 0.019999999999999993,
+            "Y": 0.026999999999999958,
+            "Z": 0.955
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.02000000000000001,
+            "Y": -0.10999999999999993,
+            "Z": 0.9249999999999999
+          },
+          "End": {
+            "X": 0.02000000000000001,
+            "Y": -0.10999999999999992,
+            "Z": 0.8250000000000001
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        }
+      ],
+      "PlaneOrigin": {
+        "X": 0.019999999999999997,
+        "Y": -1.734723475976807E-18,
+        "Z": 0.875
+      },
+      "PlaneNormal": {
+        "X": 1.0,
+        "Y": 1.2849803525754134E-16,
+        "Z": -0.0
+      },
+      "RegionCount": 0,
+      "ContourCount": 0
+    },
+    {
+      "Name": "86",
+      "Plane": "Face",
+      "PlaneType": 1,
+      "Segments": [
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": -0.019999999999999993,
+            "Y": -0.07561442442915887,
+            "Z": 0.8393445713394455
+          },
+          "End": {
+            "X": -0.019999999999999993,
+            "Y": -0.07561442442915887,
+            "Z": 0.8393445713394455
+          },
+          "Center": {
+            "X": -0.019999999999999993,
+            "Y": -0.07999999999999995,
+            "Z": 0.825
+          },
+          "Radius": 0.015000000000000029,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": -0.019999999999999993,
+            "Y": -0.07561442442915893,
+            "Z": 0.9393445713394455
+          },
+          "End": {
+            "X": -0.019999999999999993,
+            "Y": -0.07561442442915893,
+            "Z": 0.9393445713394455
+          },
+          "Center": {
+            "X": -0.019999999999999993,
+            "Y": -0.07999999999999996,
+            "Z": 0.925
+          },
+          "Radius": 0.01499999999999991,
+          "IsCircle": true,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": -0.01999999999999999,
+            "Y": -0.10999999999999993,
+            "Z": 0.9249999999999999
+          },
+          "End": {
+            "X": -0.019999999999999993,
+            "Y": -0.07999999999999996,
+            "Z": 0.9549999999999998
+          },
+          "Center": {
+            "X": -0.019999999999999993,
+            "Y": -0.07999999999999996,
+            "Z": 0.925
+          },
+          "Radius": 0.02999999999999997,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": -0.019999999999999993,
+            "Y": -0.07999999999999995,
+            "Z": 0.795
+          },
+          "End": {
+            "X": -0.01999999999999999,
+            "Y": -0.10999999999999992,
+            "Z": 0.8250000000000001
+          },
+          "Center": {
+            "X": -0.019999999999999993,
+            "Y": -0.07999999999999995,
+            "Z": 0.825
+          },
+          "Radius": 0.029999999999999916,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": -0.020000000000000007,
+            "Y": 0.02699999999999995,
+            "Z": 0.955
+          },
+          "End": {
+            "X": -0.02,
+            "Y": -0.02699999999999999,
+            "Z": 0.9549999999999998
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": -0.02,
+            "Y": -0.027000000000000003,
+            "Z": 0.7950000000000002
+          },
+          "End": {
+            "X": -0.020000000000000007,
+            "Y": 0.026999999999999972,
+            "Z": 0.795
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": -0.020000000000000007,
+            "Y": 0.026999999999999972,
+            "Z": 0.795
+          },
+          "End": {
+            "X": -0.020000000000000007,
+            "Y": 0.02699999999999995,
+            "Z": 0.955
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": -0.02,
+            "Y": -0.02699999999999999,
+            "Z": 0.9549999999999998
+          },
+          "End": {
+            "X": -0.019999999999999993,
+            "Y": -0.07999999999999996,
+            "Z": 0.9549999999999998
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": -0.01999999999999999,
+            "Y": -0.10999999999999993,
+            "Z": 0.9249999999999999
+          },
+          "End": {
+            "X": -0.01999999999999999,
+            "Y": -0.10999999999999992,
+            "Z": 0.8250000000000001
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": -0.019999999999999993,
+            "Y": -0.07999999999999995,
+            "Z": 0.795
+          },
+          "End": {
+            "X": -0.02,
+            "Y": -0.027000000000000003,
+            "Z": 0.7950000000000002
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        }
+      ],
+      "PlaneOrigin": {
+        "X": -0.020000000000000007,
+        "Y": -6.938893903907228E-18,
+        "Z": 0.875
+      },
+      "PlaneNormal": {
+        "X": -1.0,
+        "Y": -1.2849803525754137E-16,
+        "Z": 0.0
+      },
+      "RegionCount": 0,
+      "ContourCount": 0
+    }
+  ],
+  "Operations": [
+    {
+      "Type": "Extrude",
+      "Sketch": "23",
+      "Depth1": 1.75,
+      "Depth2": 0.0,
+      "EndCondition1": "Blind",
+      "EndCondition2": "Blind",
+      "FromCondition": "SketchPlane",
+      "FromOffset": 0.0,
+      "ReverseOffset": false,
+      "ReverseDirection": false,
+      "FeatureName": "35",
+      "DraftAngle1": 0.0,
+      "DraftAngle2": 0.0,
+      "DraftDir1": false,
+      "DraftDir2": false,
+      "RevolveAngle": 0.0,
+      "RevolveAngle1": 0.0,
+      "RevolveAngle2": 0.0,
+      "RevolveEndCondition1": null,
+      "RevolveEndCondition2": null,
+      "IsThinRevolve": false,
+      "RevolveAxisType": null,
+      "RevolveAxisStart": null,
+      "RevolveAxisEnd": null,
+      "ShellThickness": 0.0,
+      "ShellOutward": false,
+      "ShellDirection": 0,
+      "FacesToRemove": null,
+      "MultiThicknessFaces": null,
+      "MirrorPlane": null,
+      "MirrorPlaneOrigin": null,
+      "MirrorPlaneNormal": null,
+      "MirrorFeatures": null,
+      "FilletType": null,
+      "FilletRadius": 0.0,
+      "FilletDistance": 0.0,
+      "FilletRadiusValues": null,
+      "FilletDistanceValues": null,
+      "ChamferType": null,
+      "ChamferDistance1": 0.0,
+      "ChamferDistance2": 0.0,
+      "ChamferAngle": 0.0,
+      "Edges": null,
+      "HoleType": 0,
+      "HoleStandard": "",
+      "HoleDiameter": 0.0,
+      "HoleDepth": 0.0,
+      "CounterboreEnabled": false,
+      "CounterboreDiameter": 0.0,
+      "CounterboreDepth": 0.0,
+      "CountersinkEnabled": false,
+      "CountersinkAngle": 0.0,
+      "CountersinkDiameter": 0.0,
+      "CountersinkDepth": 0.0,
+      "ThreadEnabled": false,
+      "ThreadDepth": 0.0,
+      "ThreadPitch": 0.0,
+      "HolePositions": []
+    },
+    {
+      "Type": "Cut",
+      "Sketch": "40",
+      "Depth1": 0.03999999955296516,
+      "Depth2": 0.0,
+      "EndCondition1": "Blind",
+      "EndCondition2": "ThroughAll",
+      "FromCondition": "SketchPlane",
+      "FromOffset": 0.0,
+      "ReverseOffset": false,
+      "ReverseDirection": false,
+      "FeatureName": "54",
+      "DraftAngle1": 0.0,
+      "DraftAngle2": 0.0,
+      "DraftDir1": false,
+      "DraftDir2": false,
+      "RevolveAngle": 0.0,
+      "RevolveAngle1": 0.0,
+      "RevolveAngle2": 0.0,
+      "RevolveEndCondition1": null,
+      "RevolveEndCondition2": null,
+      "IsThinRevolve": false,
+      "RevolveAxisType": null,
+      "RevolveAxisStart": null,
+      "RevolveAxisEnd": null,
+      "ShellThickness": 0.0,
+      "ShellOutward": false,
+      "ShellDirection": 0,
+      "FacesToRemove": null,
+      "MultiThicknessFaces": null,
+      "MirrorPlane": null,
+      "MirrorPlaneOrigin": null,
+      "MirrorPlaneNormal": null,
+      "MirrorFeatures": null,
+      "FilletType": null,
+      "FilletRadius": 0.0,
+      "FilletDistance": 0.0,
+      "FilletRadiusValues": null,
+      "FilletDistanceValues": null,
+      "ChamferType": null,
+      "ChamferDistance1": 0.0,
+      "ChamferDistance2": 0.0,
+      "ChamferAngle": 0.0,
+      "Edges": null,
+      "HoleType": 0,
+      "HoleStandard": "",
+      "HoleDiameter": 0.0,
+      "HoleDepth": 0.0,
+      "CounterboreEnabled": false,
+      "CounterboreDiameter": 0.0,
+      "CounterboreDepth": 0.0,
+      "CountersinkEnabled": false,
+      "CountersinkAngle": 0.0,
+      "CountersinkDiameter": 0.0,
+      "CountersinkDepth": 0.0,
+      "ThreadEnabled": false,
+      "ThreadDepth": 0.0,
+      "ThreadPitch": 0.0,
+      "HolePositions": []
+    },
+    {
+      "Type": "Extrude",
+      "Sketch": "55",
+      "Depth1": 0.008,
+      "Depth2": 0.0,
+      "EndCondition1": "Blind",
+      "EndCondition2": "Blind",
+      "FromCondition": "SketchPlane",
+      "FromOffset": 0.0,
+      "ReverseOffset": false,
+      "ReverseDirection": false,
+      "FeatureName": "85",
+      "DraftAngle1": 0.0,
+      "DraftAngle2": 0.0,
+      "DraftDir1": false,
+      "DraftDir2": false,
+      "RevolveAngle": 0.0,
+      "RevolveAngle1": 0.0,
+      "RevolveAngle2": 0.0,
+      "RevolveEndCondition1": null,
+      "RevolveEndCondition2": null,
+      "IsThinRevolve": false,
+      "RevolveAxisType": null,
+      "RevolveAxisStart": null,
+      "RevolveAxisEnd": null,
+      "ShellThickness": 0.0,
+      "ShellOutward": false,
+      "ShellDirection": 0,
+      "FacesToRemove": null,
+      "MultiThicknessFaces": null,
+      "MirrorPlane": null,
+      "MirrorPlaneOrigin": null,
+      "MirrorPlaneNormal": null,
+      "MirrorFeatures": null,
+      "FilletType": null,
+      "FilletRadius": 0.0,
+      "FilletDistance": 0.0,
+      "FilletRadiusValues": null,
+      "FilletDistanceValues": null,
+      "ChamferType": null,
+      "ChamferDistance1": 0.0,
+      "ChamferDistance2": 0.0,
+      "ChamferAngle": 0.0,
+      "Edges": null,
+      "HoleType": 0,
+      "HoleStandard": "",
+      "HoleDiameter": 0.0,
+      "HoleDepth": 0.0,
+      "CounterboreEnabled": false,
+      "CounterboreDiameter": 0.0,
+      "CounterboreDepth": 0.0,
+      "CountersinkEnabled": false,
+      "CountersinkAngle": 0.0,
+      "CountersinkDiameter": 0.0,
+      "CountersinkDepth": 0.0,
+      "ThreadEnabled": false,
+      "ThreadDepth": 0.0,
+      "ThreadPitch": 0.0,
+      "HolePositions": []
+    },
+    {
+      "Type": "Extrude",
+      "Sketch": "86",
+      "Depth1": 0.008,
+      "Depth2": 0.0,
+      "EndCondition1": "Blind",
+      "EndCondition2": "Blind",
+      "FromCondition": "SketchPlane",
+      "FromOffset": 0.0,
+      "ReverseOffset": false,
+      "ReverseDirection": false,
+      "FeatureName": "92",
+      "DraftAngle1": 0.0,
+      "DraftAngle2": 0.0,
+      "DraftDir1": false,
+      "DraftDir2": false,
+      "RevolveAngle": 0.0,
+      "RevolveAngle1": 0.0,
+      "RevolveAngle2": 0.0,
+      "RevolveEndCondition1": null,
+      "RevolveEndCondition2": null,
+      "IsThinRevolve": false,
+      "RevolveAxisType": null,
+      "RevolveAxisStart": null,
+      "RevolveAxisEnd": null,
+      "ShellThickness": 0.0,
+      "ShellOutward": false,
+      "ShellDirection": 0,
+      "FacesToRemove": null,
+      "MultiThicknessFaces": null,
+      "MirrorPlane": null,
+      "MirrorPlaneOrigin": null,
+      "MirrorPlaneNormal": null,
+      "MirrorFeatures": null,
+      "FilletType": null,
+      "FilletRadius": 0.0,
+      "FilletDistance": 0.0,
+      "FilletRadiusValues": null,
+      "FilletDistanceValues": null,
+      "ChamferType": null,
+      "ChamferDistance1": 0.0,
+      "ChamferDistance2": 0.0,
+      "ChamferAngle": 0.0,
+      "Edges": null,
+      "HoleType": 0,
+      "HoleStandard": "",
+      "HoleDiameter": 0.0,
+      "HoleDepth": 0.0,
+      "CounterboreEnabled": false,
+      "CounterboreDiameter": 0.0,
+      "CounterboreDepth": 0.0,
+      "CountersinkEnabled": false,
+      "CountersinkAngle": 0.0,
+      "CountersinkDiameter": 0.0,
+      "CountersinkDepth": 0.0,
+      "ThreadEnabled": false,
+      "ThreadDepth": 0.0,
+      "ThreadPitch": 0.0,
+      "HolePositions": []
+    }
+  ],
+  "RefPlanes": [],
+  "FeatureTypes": [
+    "CommentsFolder",
+    "FavoriteFolder",
+    "HistoryFolder",
+    "SelectionSetFolder",
+    "SensorFolder",
+    "DocsFolder",
+    "DetailCabinet",
+    "InkMarkupFolder",
+    "SurfaceBodyFolder",
+    "SolidBodyFolder",
+    "EnvFolder",
+    "EqnFolder",
+    "MaterialFolder",
+    "RefPlane",
+    "RefPlane",
+    "RefPlane",
+    "OriginProfileFeature",
+    "ProfileFeature",
+    "Extrusion",
+    "ProfileFeature",
+    "Cut",
+    "ProfileFeature",
+    "Boss",
+    "ProfileFeature",
+    "Boss"
+  ],
+  "FailedOperations": []
+}

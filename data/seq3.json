@@ -1,0 +1,419 @@
+{
+  "Sketches": [
+    {
+      "Name": "25",
+      "Plane": "Front",
+      "PlaneType": 0,
+      "Segments": [
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.0,
+            "Y": 1.0668,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.0,
+            "Y": 1.0668,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 1.0668,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 1.0668,
+            "Z": 0.0
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        }
+      ],
+      "PlaneOrigin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "PlaneNormal": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 1.0
+      },
+      "RegionCount": 0,
+      "ContourCount": 0
+    },
+    {
+      "Name": "36",
+      "Plane": "Face",
+      "PlaneType": 1,
+      "Segments": [
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.1016,
+            "Z": 0.012700000000000003
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.10160000000000002,
+            "Z": 0.03809999999999991
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.10160000000000002,
+            "Z": 0.03809999999999991
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.07620000000000003,
+            "Z": 0.03810000000000008
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.07620000000000003,
+            "Z": 0.03810000000000008
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.07620000000000005,
+            "Z": 0.06350000000000007
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.15240000000000006,
+            "Z": 0.06350000000000007
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.07620000000000005,
+            "Z": 0.06350000000000007
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.15240000000000004,
+            "Z": 0.03810000000000008
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.15240000000000006,
+            "Z": 0.06350000000000007
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.127,
+            "Z": 0.03809999999999991
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.15240000000000004,
+            "Z": 0.03810000000000008
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.12700000000000009,
+            "Z": 0.012700000000000003
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.127,
+            "Z": 0.03809999999999991
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.3048,
+            "Y": 0.12700000000000009,
+            "Z": 0.012700000000000003
+          },
+          "End": {
+            "X": 0.3048,
+            "Y": 0.1016,
+            "Z": 0.012700000000000003
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        }
+      ],
+      "PlaneOrigin": {
+        "X": 0.3048,
+        "Y": 0.5334,
+        "Z": 0.0
+      },
+      "PlaneNormal": {
+        "X": 1.0,
+        "Y": -0.0,
+        "Z": -0.0
+      },
+      "RegionCount": 0,
+      "ContourCount": 0
+    },
+    {
+      "Name": "61",
+      "Plane": "Face",
+      "PlaneType": 1,
+      "Segments": [
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.1651,
+            "Y": 0.4712389340311651,
+            "Z": -0.0127
+          },
+          "End": {
+            "X": 0.13970000000000002,
+            "Y": 0.4712389340311651,
+            "Z": -0.0127
+          },
+          "Center": {
+            "X": 0.1524,
+            "Y": 0.4712389340311651,
+            "Z": -0.0127
+          },
+          "Radius": 0.012699999999999989,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Arc",
+          "Start": {
+            "X": 0.13970000000000002,
+            "Y": 0.8001000000000005,
+            "Z": -0.0127
+          },
+          "End": {
+            "X": 0.1651,
+            "Y": 0.8001000000000005,
+            "Z": -0.0127
+          },
+          "Center": {
+            "X": 0.1524,
+            "Y": 0.8001000000000005,
+            "Z": -0.0127
+          },
+          "Radius": 0.012699999999999989,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 1
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.1524,
+            "Y": 0.4712389340311651,
+            "Z": -0.0127
+          },
+          "End": {
+            "X": 0.1524,
+            "Y": 0.8001000000000005,
+            "Z": -0.0127
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": true,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.1651,
+            "Y": 0.4712389340311651,
+            "Z": -0.0127
+          },
+          "End": {
+            "X": 0.1651,
+            "Y": 0.8001000000000005,
+            "Z": -0.0127
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": {
+            "X": 0.13970000000000002,
+            "Y": 0.4712389340311651,
+            "Z": -0.0127
+          },
+          "End": {
+            "X": 0.13970000000000002,
+            "Y": 0.8001000000000005,
+            "Z": -0.0127
+          },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        }
+      ],
+      "PlaneOrigin": {
+        "X": 0.1524,
+        "Y": 0.5334,
+        "Z": -0.0127
+      },
+      "PlaneNormal": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -1.0
+      },
+      "RegionCount": 0,
+      "ContourCount": 0
+    }
+  ],
+  "Operations": [
+    {
+      "Type": "Extrude",
+      "Sketch": "25",
+      "Depth1": 0.0254,
+      "Depth2": 0.0,
+      "EndCondition1": "MidPlane",
+      "EndCondition2": "Blind",
+      "FromCondition": "SketchPlane",
+      "FromOffset": 0.0,
+      "ReverseOffset": false,
+      "ReverseDirection": false,
+      "Flip": false,
+      "FeatureName": "35"
+    },
+    {
+      "Type": "Extrude",
+      "Sketch": "36",
+      "Depth1": 0.30480000000000007,
+      "Depth2": 0.0,
+      "EndCondition1": "Blind",
+      "EndCondition2": "Blind",
+      "FromCondition": "SketchPlane",
+      "FromOffset": 0.0,
+      "ReverseOffset": false,
+      "ReverseDirection": true,
+      "Flip": false,
+      "FeatureName": "60"
+    },
+    {
+      "Type": "Cut",
+      "Sketch": "61",
+      "Depth1": 0.02539999984651804,
+      "Depth2": 0.0,
+      "EndCondition1": "Blind",
+      "EndCondition2": "Blind",
+      "FromCondition": "SketchPlane",
+      "FromOffset": 0.0,
+      "ReverseOffset": false,
+      "ReverseDirection": false,
+      "Flip": false,
+      "FeatureName": "67"
+    }
+  ]
+}

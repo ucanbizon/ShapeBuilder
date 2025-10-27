@@ -1,0 +1,87 @@
+{
+  "Sketches": [
+    {
+      "Name": "10",
+      "Plane": "Front",
+      "Segments": [
+        {
+          "Type": "Line",
+          "Start": { "X": 0.05, "Y": 0.05, "Z": 0.0 },
+          "End": { "X": -0.05, "Y": 0.05, "Z": 0.0 },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": { "X": -0.05, "Y": 0.05, "Z": 0.0 },
+          "End": { "X": -0.05, "Y": -0.05, "Z": 0.0 },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": { "X": -0.05, "Y": -0.05, "Z": 0.0 },
+          "End": { "X": 0.05, "Y": -0.05, "Z": 0.0 },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        },
+        {
+          "Type": "Line",
+          "Start": { "X": 0.05, "Y": -0.05, "Z": 0.0 },
+          "End": { "X": 0.05, "Y": 0.05, "Z": 0.0 },
+          "Center": null,
+          "Radius": 0.0,
+          "IsCircle": false,
+          "IsConstruction": false,
+          "IsClockwise": 0
+        }
+      ],
+      "PlaneOrigin": { "X": 0.0, "Y": 0.0, "Z": 0.0 },
+      "PlaneNormal": { "X": 0.0, "Y": 0.0, "Z": 1.0 }
+    },
+    {
+      "Name": "14",
+      "Plane": "Front",
+      "Segments": [
+        {
+          "Type": "Arc",
+          "Start": { "X": 0.02, "Y": 0.0, "Z": 0.0 },
+          "End": { "X": 0.02, "Y": 0.0, "Z": 0.0 },
+          "Center": { "X": 0.0, "Y": 0.0, "Z": 0.0 },
+          "Radius": 0.02,
+          "IsCircle": true,
+          "IsConstruction": false,
+		  "ReverseDirection": false,
+          "IsClockwise": 1
+        }
+      ],
+      "PlaneOrigin": { "X": 0.0, "Y": 0.0, "Z": 0.0 },
+      "PlaneNormal": { "X": 0.0, "Y": 0.0, "Z": 1.0 }
+    }
+  ],
+  "Operations": [
+    {
+      "Type": "Extrude",
+      "Sketch": "10",
+      "Depth1": 0.05,
+      "EndCondition1": "MidPlane",
+      "FeatureName": "12"
+    },
+    {
+      "Type": "Cut",
+      "Sketch": "14",
+      "Depth1": 1000.0,
+      "EndCondition1": "ThroughAll",
+      "FeatureName": "16"
+    }
+  ]
+}
